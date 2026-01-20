@@ -1,0 +1,12 @@
+name: REGD
+title: REGD
+username: hgoers
+account: hgoers
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 9858293
+bundleId: 11470161
+url: https://hgoers.shinyapps.io/REGD/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
